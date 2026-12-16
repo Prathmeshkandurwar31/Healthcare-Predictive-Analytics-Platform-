@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Healthcare Predictive Analytics Platform
 
 An educational end-to-end healthcare analytics project built with Python, Pandas,
@@ -118,3 +119,7 @@ Replace `YOUR-USERNAME` with your GitHub username.
 - Add unit tests and input validation
 - Add Docker deployment and CI workflow
 - Add role-based access controls only if moving beyond a local demo
+=======
+# Healthcare-Predictive-Analytics-Platform
+A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+>>>>>>> 4333f7ab491a6df27302da777b91d76db7b110cf
