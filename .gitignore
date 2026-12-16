@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated artifacts
+data/*.csv
+data/*.db
+models/*.joblib
+reports/*.json
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
